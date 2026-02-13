@@ -1,0 +1,132 @@
+<html lang="ja">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Kindleプロデューサー 黒川まゆ</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  body { font-family: 'Noto Sans JP', sans-serif; }
+</style>
+</head>
+
+<body class="bg-stone-50 text-stone-800">
+
+<!-- Hero -->
+<section class="px-6 py-20 text-center">
+  <h1 class="text-3xl md:text-4xl font-medium tracking-wide mb-6">
+    Kindleプロデューサー<br class="md:hidden">黒川まゆ
+  </h1>
+  <p class="text-base md:text-lg text-stone-600 leading-relaxed max-w-xl mx-auto">
+    がんばれない日に、<br>
+    静かに寄り添う一冊を。<br><br>
+    心を整える読書体験を届けています。
+  </p>
+</section>
+
+<!-- Divider -->
+<div class="w-12 h-px bg-stone-300 mx-auto"></div>
+
+<!-- About -->
+<section class="px-6 py-20 max-w-3xl mx-auto text-center">
+  <h2 class="text-xl tracking-widest mb-8 text-stone-700">ABOUT</h2>
+  <p class="text-stone-600 leading-loose">
+    働きすぎてしまう30代女性へ。<br><br>
+    本に救われた経験から、<br>
+    心の状態に合わせたKindle書籍を企画・制作しています。<br><br>
+    「本が、人生の呼吸になる」<br>
+    そんな一冊を、丁寧に。
+  </p>
+</section>
+
+<!-- Works -->
+<section class="bg-white py-20 px-6">
+  <h2 class="text-xl tracking-widest text-center mb-12 text-stone-700">
+    WORKS
+  </h2>
+
+  <div class="space-y-16 max-w-4xl mx-auto">
+
+    <!-- Book 1 -->
+    <div class="flex flex-col md:flex-row gap-8 items-center">
+      <img src="BOOK_IMAGE_URL_1"
+           class="w-44 shadow-sm"
+           alt="作品1">
+      <div class="max-w-md">
+        <h3 class="text-lg font-medium mb-4">作品タイトル①</h3>
+        <p class="text-stone-600 leading-relaxed mb-6">
+          ストレスフルな毎日から、あなたらしさを取り戻す読書法。
+          心の状態にあわせて選べる一冊。
+        </p>
+        <a href="https://amzn.asia/d/07cbQP0M"
+           target="_blank"
+           class="inline-block border border-stone-400 px-6 py-2 text-sm tracking-wide hover:bg-stone-100 transition">
+          Amazonで見る
+        </a>
+      </div>
+    </div>
+
+    <!-- Book 2 -->
+    <div class="flex flex-col md:flex-row gap-8 items-center">
+      <img src="BOOK_IMAGE_URL_2"
+           class="w-44 shadow-sm"
+           alt="作品2">
+      <div class="max-w-md">
+        <h3 class="text-lg font-medium mb-4">作品タイトル②</h3>
+        <p class="text-stone-600 leading-relaxed mb-6">
+          自分をすり減らさないための思考と習慣。
+          忙しい日常の中で、静かな時間を取り戻す一冊。
+        </p>
+        <a href="https://amzn.asia/d/0dwtoj0Y"
+           target="_blank"
+           class="inline-block border border-stone-400 px-6 py-2 text-sm tracking-wide hover:bg-stone-100 transition">
+          Amazonで見る
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="px-6 py-20 bg-stone-50">
+  <h2 class="text-xl tracking-widest text-center mb-12 text-stone-700">
+    CONTACT
+  </h2>
+
+  <form action="https://formspree.io/f/your-form-id"
+        method="POST"
+        class="max-w-xl mx-auto space-y-8">
+
+    <div>
+      <label class="block text-sm mb-2 text-stone-600">お名前</label>
+      <input type="text" name="name" required
+        class="w-full border-b border-stone-400 bg-transparent py-2 focus:outline-none focus:border-stone-700">
+    </div>
+
+    <div>
+      <label class="block text-sm mb-2 text-stone-600">メールアドレス</label>
+      <input type="email" name="email" required
+        class="w-full border-b border-stone-400 bg-transparent py-2 focus:outline-none focus:border-stone-700">
+    </div>
+
+    <div>
+      <label class="block text-sm mb-2 text-stone-600">お問い合わせ内容</label>
+      <textarea name="message" rows="4" required
+        class="w-full border-b border-stone-400 bg-transparent py-2 focus:outline-none focus:border-stone-700"></textarea>
+    </div>
+
+    <button type="submit"
+      class="w-full border border-stone-500 py-3 tracking-wide hover:bg-stone-100 transition">
+      送信する
+    </button>
+  </form>
+</section>
+
+<!-- Footer -->
+<footer class="py-8 text-center text-xs text-stone-500">
+  © 2026 MAYU KUROKAWA
+</footer>
+
+</body>
+</html>
